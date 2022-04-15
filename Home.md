@@ -60,7 +60,7 @@ Go to APIs & Services => Credentials => Create credentials
 
 [[images/13.png]]
 
-[[images/14.png]
+[[images/14.png]]
 
 ### Eclipse Setup & Project Explanation
 
