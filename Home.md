@@ -16,7 +16,7 @@ Create a new project in the Google cloud console.
 
 Add Project Name and click 'Create'
 
-[[images/3]]
+[[images/3.png]]
 
 Open project
 
