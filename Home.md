@@ -12,102 +12,69 @@ URL: [https://saas-app-007.uc.r.appspot.com)
 
 ### Creating Cloud Set-Up
 
-Create a new project in your Google cloud console.
+Create a new project in the Google cloud console.
 
-Add your Project Name
+Add Project Name and click 'Create'
 
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c1.png)
-Click Create
+[[images/3]]
 
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c2.png)
+Open project
 
-Go to Your Project
+[[images/4]]
 
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c3.png)
 From Navigation menu Go to
 
-    App Engine => Dashboard
+    App Engine => Dashboard => Create Application
 
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c4.png)
+[[images/5]]
 
-Click Create Appliaction
+Select language as Java
 
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c5.png)
+[[images/6]]
 
-In language select Java
+Go To API Services => Library
 
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c6.png)
+[[images/7]]
 
-Click Next
+Search for Cloud Vision API and open it
 
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c7.png)
+[[images/8]]
 
-Go To API Services
+Click on Enable
 
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c8.png)
+[[images/9]]
 
-Search Cloud Vision API
+Now go to IAM & Admin from the navigation panel
 
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c9.png)
+[[images/10]]
 
-Enable API
+In that go to Service Accounts
 
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c10.png)
+[[images/11]]
 
-Go to IAM & Admin
+Create service account by providing the name and details
 
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c11.png)
+[[images/12]]
 
-Go to Service Account
-
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c12.png)
-
-Create service
-
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c13.png)
 Go to APIs & Services => Credentials => Create credentials
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c14.png)
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c15.png)
 
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c16.png)
+[[images/13]]
 
-### Ecllipse Setup & Project Explannation
+[[images/14]
 
-Go to App Engine in the ecllipse.
-Click on Create New Project
+### Eclipse Setup & Project Explanation
 
-Go to Google App Engine Standard Java Project
-Add your Project name.
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/e1.png)
+Create New project
 
-Check Create as Maven Project.
+[[images/15]]
 
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/e2.png)
+Create as Maven Project.
 
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/e3.png)
+[[images/16]]
 
-Add neccessary dependencies in pom.xml file. In this google-cloud-vision - artifact is necessary for detecting labels.
+Java version 11 is used along with Maven in this project. After the app is created and checked locally,
+the project is deployed to google cloud.
 
-After that create application jsp pages and their corresponding servlets.
-index.jsp: This page allows to upload image to the application.
-The Upload.java servlet gets the requests.
+[[images/17]]
 
-**index.jsp** - Allows us to upload an image.
-
-**Upload.java** - It is a servlet that gets the request. After receiving the request, the image is converted to blobbytes. BLOB allows us to manage the creation and serving of large, immutable blobs to users. After that it is processed in the method getImageLabels() in order to to fetch the image labels by using the Google CV api. The fetched label results are then redirected to the view using labels.jsp
-
-**BlobstoreService** -
-
-com.google.appengine.api.blobstore
-BLOB - Binary Large OBject.BLOB is a collection of binary data that is stored as a single entity.
-
-[https://cloud.google.com/appengine/docs/standard/java/javadoc/com/google/appengine/api/blobstore/BlobstoreService](https://cloud.google.com/appengine/docs/standard/java/javadoc/com/google/appengine/api/blobstore/BlobstoreService)
-
-**Send feedback AnnotateImageRequest** - This API requests for performing Google Cloud Vision API tasks over a user-provided image, with user-requested features, and with context information.
-
-[https://cloud.google.com/vision/docs/reference/rest/v1/AnnotateImageRequest](https://cloud.google.com/vision/docs/reference/rest/v1/AnnotateImageRequest)
-
-After creating app deploy your project to google cloud in the cloud project created.
-![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/e4.png)
-
-### State of system :- This application runs properly and able to detect images
+### Final State :- This application runs properly and is able to detect images
