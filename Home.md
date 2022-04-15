@@ -1,16 +1,14 @@
-# SAAS-Google-Cloud-Vision-API
+# Software as a Service: Google Cloud Vision API
 
-URL: [https://saas-app-007.uc.r.appspot.com)
+URL: https://websaas.ue.r.appspot.com/
 
-## App Running
+## Output
 
 [[images/1.PNG]]
 
 [[images/2.PNG]]
 
-## Explanation
-
-### Creating Cloud Set-Up
+### Google Cloud Set-up
 
 Create a new project in the Google cloud console.
 
@@ -62,7 +60,7 @@ Go to APIs & Services => Credentials => Create credentials
 
 [[images/14.png]]
 
-### Eclipse Setup & Project Explanation
+### Eclipse Setup
 
 Create New project
 
@@ -77,4 +75,4 @@ the project is deployed to google cloud.
 
 [[images/17.png]]
 
-### Final State :- This application runs properly and is able to detect images
+### Final State :- This application is running properly and is able to detect images
